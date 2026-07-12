@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "henriks-claude-plugins",
+  "description": "Claude Code plugins by Henrik Schnettler.",
+  "owner": {
+    "name": "Henrik Schnettler",
+    "url": "https://github.com/HenrikSchnettler"
+  },
+  "plugins": [
+    {
+      "name": "cache-assistant",
+      "description": "Understand and control your Claude Code prompt-cache window: a live tier and countdown statusline, cache-expiry and model/effort guards, a non-destructive statusline installer, and a tier-aware keep-cache-alive loop.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/HenrikSchnettler/cache-assistant.git"
+      },
+      "homepage": "https://github.com/HenrikSchnettler/cache-assistant",
+      "category": "productivity",
+      "tags": ["prompt-cache", "statusline", "hooks", "cost", "keep-alive"]
+    }
+  ]
+}
